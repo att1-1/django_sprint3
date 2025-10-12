@@ -1,7 +1,6 @@
 from django.db import models
 from django.contrib.auth import get_user_model
 
-
 User = get_user_model()
 
 
@@ -10,6 +9,7 @@ class BaseModel(models.Model):
     Абстрактная модель.
     Добавляет метку создания по времени и флаг is_published.
     """
+
     is_published = models.BooleanField(
         default=True,
         verbose_name='Опубликовано',
